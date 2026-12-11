@@ -2,4 +2,8 @@ missing_files.txt
 
 nohup.out
 
-s3_credential.py
+s3_credentials.py
+
+imerg_uncertainty/plots
+
+__pycache__
